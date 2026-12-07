@@ -1,6 +1,6 @@
 # Shanmugam Kugan
 
-**Digital Transformation Consultant · Digital Commerce & Supply Chain · a Fortune 500 company**
+**Digital Transformation Consultant · Digital Commerce & Supply Chain · a Fortune 500 company**<br>
 Chennai, India · [LinkedIn](https://www.linkedin.com/in/shanmugamkugan/) · me@shanmu.in
 
 I help large enterprises turn complex operations into simple, measurable digital experiences. My work connects strategy, design and delivery: from the first problem statement and CXO storyline, through service and product design, to adoption and the dashboards that prove it worked.
